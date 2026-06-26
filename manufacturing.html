@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manufacturing | Leafpure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url('images/manufacturing_facility.png') center/cover;
+            padding: 150px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .stat-card {
+            background: var(--light);
+            padding: 40px 20px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            border: 1px solid var(--gray-light);
+        }
+
+        .stat-card h3 {
+            font-size: 3rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-main"><span class="logo-leaf">LEAF</span><span class="logo-pure">PURE</span></div>
+                <div class="logo-tagline">Inspired by Green Energy</div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="manufacturing.html" class="nav-link">Manufacturing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header fade-in-up">
+        <div class="container">
+            <h1 style="font-size: 3rem; color: var(--primary);">Manufacturing Excellence</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Scale, Precision, and Quality in Every Product.</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="stats-grid fade-in-up">
+                <div class="stat-card">
+                    <h3>100k+</h3>
+                    <p>Sq. Ft. Facility</p>
+                </div>
+                <div class="stat-card">
+                    <h3>50k</h3>
+                    <p>Units/Day Capacity</p>
+                </div>
+                <div class="stat-card">
+                    <h3>15+</h3>
+                    <p>Assembly Lines</p>
+                </div>
+                <div class="stat-card">
+                    <h3>500+</h3>
+                    <p>Skilled Workers</p>
+                </div>
+            </div>
+
+            <div class="section-title fade-in-up" style="margin-top: 80px;">
+                <h2>Dedicated Assembly Lines</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 40px;" class="fade-in-up">
+                <div>
+                    <img src="images/reflector_testing_line.jpg" alt="Reflector Testing Line" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); margin-bottom: 20px; width: 100%; height: 250px; object-fit: cover;">
+                    <img src="images/assembly_line.jpg" alt="Assembly Line 4" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); width: 100%; height: 250px; object-fit: cover;">
+                </div>
+                <div>
+                    <h3 style="font-size: 2rem; margin-bottom: 20px;">Organized Manual Assembly</h3>
+                    <p style="margin-bottom: 15px;">Our production floor features highly organized assembly lines dedicated to precision and quality. Every stage, from switch-circuit testing to final assembly, is meticulously handled by our trained personnel.</p>
+                    <ul style="list-style: disc; margin-left: 20px; color: var(--dark-light);">
+                        <li>Dedicated Production Lines</li>
+                        <li>Switch & Circuit Testing Stations</li>
+                        <li>Reflector Alignment & Testing</li>
+                        <li>High-Volume Packaging & Dispatch</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section-title fade-in-up" style="margin-top: 80px;">
+                <h2>Empowering Local Communities</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 40px;" class="fade-in-up">
+                <div style="order: 2;">
+                    <img src="images/workforce.png" alt="Leafpure Workforce" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); width: 100%; height: 400px; object-fit: cover;">
+                </div>
+                <div style="order: 1;">
+                    <h3 style="font-size: 2rem; margin-bottom: 20px;">Precision Hand-Assembly</h3>
+                    <p style="margin-bottom: 15px;">While our automation handles scale, it’s our dedicated workforce that ensures precision quality. We are proud to employ hundreds of skilled local workers, with a strong focus on women empowerment in manufacturing.</p>
+                    <p style="margin-bottom: 15px;">Every torch, circuit board, and LED housing is meticulously assembled and visually inspected by our trained staff on our clean, organized assembly lines.</p>
+                    <ul style="list-style: disc; margin-left: 20px; color: var(--dark-light);">
+                        <li>Empowering Women in Manufacturing</li>
+                        <li>Rigorous Manual Quality Checks</li>
+                        <li>Clean & Safe Working Environment</li>
+                        <li>Community Skill Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

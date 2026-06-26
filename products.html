@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Leafpure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url('images/hero_background.png') center/cover;
+            padding: 150px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .category-title {
+            margin: 60px 0 30px;
+            font-size: 2rem;
+            color: var(--secondary-dark);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--gray-light);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .product-img {
+            height: 220px;
+            background: #f8fafc;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid var(--gray-light);
+            overflow: hidden;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .product-model {
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            font-family: var(--font-heading);
+        }
+
+        .features-list {
+            margin: 0 0 15px 0;
+            font-size: 0.9rem;
+            color: var(--dark-light);
+            flex-grow: 1;
+        }
+
+        .features-list li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .features-list li::before {
+            content: '+';
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-main"><span class="logo-leaf">LEAF</span><span class="logo-pure">PURE</span></div>
+                <div class="logo-tagline">Inspired by Green Energy</div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="manufacturing.html" class="nav-link">Manufacturing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </header>
+
+    <div class="page-header fade-in-up">
+        <div class="container">
+            <h1 style="font-size: 3rem; color: var(--primary);">Our Product Portfolio</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Explore our extensive range of premium lighting solutions tailored for every need.</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            
+            <!-- Basic Torches Series -->
+            <h2 class="category-title fade-in-up">Basic Series Torches</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-50%201.jpg" alt="LP-50 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-50</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>3 AA Size Batteries Included</li>
+                            <li>Easy On/Off Switch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-52%201.jpg" alt="LP-52 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-52</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>2 AA Size Batteries Included</li>
+                            <li>Easy On/Off Switch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-54%20%201" alt="LP-54 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-54</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>2 AA Size Batteries Included</li>
+                            <li>Easy On/Off Switch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                    <img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-56%201.jpg" alt="LP-56 Torch">
+                    </div>
+
+                    <div class="product-info">
+                        <div class="product-model">LP-56</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>3 AA Size Batteries Included</li>
+                            <li>Easy On/Off Switch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                    <img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-62%201.jpg" alt="LP-62 Torch">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-model">LP-62</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>3 AA Size Batteries Included</li>
+                            <li>Switch With Flasher</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-60%201" alt="LP-60 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-60</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>3 AA Size Batteries Included</li>
+                            <li>Switch With Flasher</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(1)/GL-62%201.jpg" alt="LP-62 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-62</div>
+                        <ul class="features-list">
+                            <li>1 Watt LED</li>
+                            <li>3 AA Size Batteries Included</li>
+                            <li>Easy On/Off Switch</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rechargeable & Lithium Series -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Rechargeable Lithium Torches</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%203001.jpeg" alt="LP-3001 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3001</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>4-5 Hours Backup</li>
+                            <li>5W LED & Side LED</li>
+                            <li>1 Meter Type C Data Cable Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%203002.jpeg" alt="LP-3002 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3002</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>4-5 Hours Backup</li>
+                            <li>SOS Blinker & Aluminium Body</li>
+                            <li>1 Meter Type C Data Cable Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-3003.jpeg" alt="LP-3003 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3003</div>
+                        <ul class="features-list">
+                            <li>4000 mAh Lithium Battery</li>
+                            <li>6-7 Hours Backup</li>
+                            <li>5W LED & Side LED</li>
+                            <li>Type C Charger Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-3004.jpg" alt="LP-3004 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3004</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>4-5 Hours Backup</li>
+                            <li>5W LED</li>
+                            <li>1 Meter Type C Data Cable Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%203005.jpeg" alt="LP-3005 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3005</div>
+                        <ul class="features-list">
+                            <li>1200 mAh Lithium Battery</li>
+                            <li>3-4 Hours Backup</li>
+                            <li>5W LED & Side LED</li>
+                            <li>1 Meter Type C Data Cable Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-3006.jpeg" alt="LP-3006 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3006</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>4-5 Hrs Backup on Eco Mode</li>
+                            <li>5W LED & SOS Blinker</li>
+                            <li>Aluminium Body & Type C Cable</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%203007.jpeg" alt="LP-3007 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3007</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>4-5 Hrs Backup on Eco Mode</li>
+                            <li>5W LED & SOS Blinker</li>
+                            <li>Aluminium Body & Type C Cable</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%203008.jpeg" alt="LP-3008 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3008</div>
+                        <ul class="features-list">
+                            <li>Lithium-ion 1200 mAh Battery</li>
+                            <li>Backup Up To 3-4 Hrs</li>
+                            <li>With Side Light LED</li>
+                            <li>With SOS Blinker</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%206000.jpeg" alt="LP-6000 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-6000</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Lithium Battery</li>
+                            <li>2-3 Hrs Backup High / 8-10 Hrs Low</li>
+                            <li>In Built Solar Panel</li>
+                            <li>1 Meter Type C Data Cable</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Heavy Range Kisan Torch -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Heavy Range Kisan Torch</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/9900.jpg" alt="LP-9900 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-9900</div>
+                        <ul class="features-list">
+                            <li>7000 mAh Super Heavy Duty Battery</li>
+                            <li>10-12 Hours Backup on Front Light</li>
+                            <li>Shockproof Heavy ABS Body</li>
+                            <li>Solar Enabled & USB Mobile charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%205003.jpg" alt="LP-5003 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5003</div>
+                        <ul class="features-list">
+                            <li>7000 mAh Super Heavy Duty Battery</li>
+                            <li>18-20 Hrs Backup Low / 10-12 Hrs High</li>
+                            <li>Shockproof Heavy ABS Body</li>
+                            <li>Solar Enabled & USB Mobile charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-5010.png" alt="LP-5010 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5010</div>
+                        <ul class="features-list">
+                            <li>4000 mAh Lithium Battery</li>
+                            <li>10-12 Hrs Backup Low / 8-10 Hrs High</li>
+                            <li>In Built Solar Panel</li>
+                            <li>With Type C Fast Charger</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Headlamps & Chargers -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Headlamps, Chargers & Solar</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/Jugnu%20Headlamp%201.jpeg" alt="LP-3011 Jugnu Head Lamp"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3011 (Head Lamp)</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Li-ion Battery</li>
+                            <li>5 Hrs Backup High / 8 Hrs Low</li>
+                            <li>5 W High Power LED</li>
+                            <li>1 Meter Type C Cable</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/Jugnu%20headlamp%202..jpeg" alt="LP-3012 Jugnu Head Lamp"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3012 (Head Lamp)</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Li-ion Battery</li>
+                            <li>5 Hrs Backup High / 8 Hrs Low</li>
+                            <li>5 W High Power LED</li>
+                            <li>Type C Charger Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-3010.jpeg" alt="LP-3010 Head Lamp"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3010 (Head Lamp)</div>
+                        <ul class="features-list">
+                            <li>1200 mAh Li-ion Battery</li>
+                            <li>5 W High Power LED & SOS Blinker</li>
+                            <li>Lightweight, Compact & Stylish</li>
+                            <li>1 Meter Type C Cable</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-3009.jpg" alt="LP-3009 Head Lamp"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-3009 (Head Lamp)</div>
+                        <ul class="features-list">
+                            <li>2x 2400 mAh Li-ion Battery</li>
+                            <li>4 Hrs Backup High / 8 Hrs Low</li>
+                            <li>5 W High Power LED & SOS Blinker</li>
+                            <li>Type C Charger Included</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/Charger.jpg" alt="Smart Chargers"></div>
+                    <div class="product-info">
+                        <div class="product-model">Smart Chargers</div>
+                        <ul class="features-list">
+                            <li>Agriculture Spray Machine Charger</li>
+                            <li>Direct Battery Charger</li>
+                            <li>DC Pin Charger</li>
+                            <li>12V / 2 Amp, Auto Cut off</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/BARKHA SOLAR.jpeg" alt="Solar Panel"></div>
+                    <div class="product-info">
+                        <div class="product-model">3.5W Solar Panel</div>
+                        <ul class="features-list">
+                            <li>Charge your emergency lights with solar energy</li>
+                            <li>Premium build quality</li>
+                            <li>Weather resistant</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multipurpose Rechargeable Kisan Torch -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Multipurpose Rechargeable Kisan Torch</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/7700%20product%20%20(1).jpg" alt="LP-7700 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-7700</div>
+                        <ul class="features-list">
+                            <li>2500 mAh Super Heavy Duty Battery</li>
+                            <li>6-7 Hours Backup</li>
+                            <li>Long range focus up to 1500 Mtrs</li>
+                            <li>Solar Enabled Torch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/6900.jpeg" alt="LP-6900 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-6900</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Super Heavy Duty Battery</li>
+                            <li>4-5 Hours Backup</li>
+                            <li>700 Mtr Focus Distance</li>
+                            <li>Side Light For Study Purpose</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%205001.JPG" alt="LP-5001 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5001</div>
+                        <ul class="features-list">
+                            <li>4500 mAh High Power Battery</li>
+                            <li>10-12 Hours Backup</li>
+                            <li>1200 Mtr Focus Distance</li>
+                            <li>Solar Enabled & USB Mobile Charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-5007.jpeg" alt="LP-5007 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5007</div>
+                        <ul class="features-list">
+                            <li>4500 mAh Battery</li>
+                            <li>9-10 Hours Backup</li>
+                            <li>1000 mtr Focus Distance</li>
+                            <li>Side Emergency Light For Home use</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-5009.jpeg" alt="LP-5009 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5009</div>
+                        <ul class="features-list">
+                            <li>2500 mAh Battery</li>
+                            <li>5-6 Hours Backup</li>
+                            <li>800 Mtrs Focus Distance</li>
+                            <li>High Power High Lumen LED</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%205004.jpeg" alt="LP-5004 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5004</div>
+                        <ul class="features-list">
+                            <li>4500 mAh Super Heavy Duty Battery</li>
+                            <li>9-10 Hours Backup</li>
+                            <li>Focus Beam Range up to 1000 Mtrs</li>
+                            <li>Solar Enabled & USB Mobile Charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-5011.jpeg" alt="LP-5011 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5011</div>
+                        <ul class="features-list">
+                            <li>4500 mAh High Power Battery</li>
+                            <li>10-12 Hours Backup</li>
+                            <li>High Low Switch Function</li>
+                            <li>Solar Enabled & Mobile Charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%205006.jpeg" alt="LP-5006 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5006</div>
+                        <ul class="features-list">
+                            <li>7000 mAh High Power Battery</li>
+                            <li>14-15 Hours Backup</li>
+                            <li>Focused Beam up to 2000 Mtrs</li>
+                            <li>SOS Blinker & High Low Switch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-5002.jpg" alt="LP-5002 Torch"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5002</div>
+                        <ul class="features-list">
+                            <li>7200 mAh Lithium-ion Battery Pack</li>
+                            <li>12-14 Hours Backup</li>
+                            <li>Focused Beam up to 1200 Mtrs</li>
+                            <li>SOS Blinker & High Low Switch</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smart Home Essentials -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Smart Home Essentials</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-Infrared Cooktop.jpg" alt="LP-Infrared Cooktop"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-Infrared Cooktop</div>
+                        <ul class="features-list">
+                            <li>Induction Jali Included</li>
+                            <li>Easy Touch Panel (2400W)</li>
+                            <li>Powered by Infrared Technology</li>
+                            <li>Durable & Compact Design</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-Punch Mosquito Racquet.jpg" alt="LP-PUNCH Mosquito Racquet"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-PUNCH Mosquito Racquet</div>
+                        <ul class="features-list">
+                            <li>3 layer Mesh & Dual mode</li>
+                            <li>1200 mAh Li-ion battery</li>
+                            <li>Blue LED Light stand</li>
+                            <li>Type C super fast charging</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="reinternshipopportunitywithglobeamradiantpvt_ltd_%20(2)/LP%20-%20Handy%20Fan.jpeg" alt="LP-Handy Fan"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-Handy Fan</div>
+                        <ul class="features-list">
+                            <li>Extra Long Battery Backup</li>
+                            <li>2x1200 Lithium Battery</li>
+                            <li>5 Speeds & Quiet Operation</li>
+                            <li>Efficient Makeup Dryer</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/LP-2516 Oscillating Fan.jpg" alt="LP-2516 Oscillating Fan"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-2516 Oscillating Fan</div>
+                        <ul class="features-list">
+                            <li>Solar Panel Compatible</li>
+                            <li>Chargeable Battery</li>
+                            <li>Over Charge & Discharge Protection</li>
+                            <li>Oscillating Function</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Lights & Lanterns -->
+            <h2 class="category-title fade-in-up" style="margin-top: 80px;">Emergency Lights & Lanterns</h2>
+            <div class="product-grid fade-in-up">
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5100%20Solar%20emergency%20light%202.jpg" alt="LP-5100 Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5100</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Super Heavy Duty Battery</li>
+                            <li>Android Charging + Type C</li>
+                            <li>Strong ABS body</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5100%20solar%20%204.jpeg" alt="LP-5100 Solar Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5100 Solar</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Super Heavy Duty Battery</li>
+                            <li>Super Heavy Solar Panel</li>
+                            <li>Android Charging + Type C</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5400%20solar%202.jpeg" alt="LP-5400 Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5400</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Super Heavy Duty Battery</li>
+                            <li>Android Charging + Type C</li>
+                            <li>Comes with Torch</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5400%20SOLAR%20(1).jpg" alt="LP-5400 Solar Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5400 Solar</div>
+                        <ul class="features-list">
+                            <li>2000 mAh Super Heavy Duty Battery</li>
+                            <li>Super Heavy Solar Panel & Torch</li>
+                            <li>Android Charging + Type C</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5500%20Solar%202.jpeg" alt="LP-5500 Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5500</div>
+                        <ul class="features-list">
+                            <li>2500 mAh Super Heavy Duty Battery</li>
+                            <li>Android Charging + Type C</li>
+                            <li>Strong ABS body</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="new_photos/5500%20solar%201.jpeg" alt="LP-5500 Solar Emergency Light"></div>
+                    <div class="product-info">
+                        <div class="product-model">LP-5500 Solar</div>
+                        <ul class="features-list">
+                            <li>2500 mAh Super Heavy Duty Battery</li>
+                            <li>Super Heavy Solar Panel</li>
+                            <li>Android Charging + Type C</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <div class="logo-main" style="color: white;"><span class="logo-leaf">LEAF</span><span class="logo-pure" style="color: var(--primary);">PURE</span></div>
+                        <div class="logo-tagline" style="color: var(--gray);">Inspired by Green Energy</div>
+                    </a>
+                    <p style="color: var(--gray); margin-bottom: 20px;">Lighting India's Future with reliable, sustainable, and innovative solutions.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="products.html" class="footer-link">Products</a>
+                    <a href="manufacturing.html" class="footer-link">Manufacturing</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p style="color: var(--gray); margin-bottom: 10px;"> BLOCK NO 21/4, NEAR AGARWAL DHARAMSHALLA, SHAKTI NAGAR, NEW DELHI - 110007</p>
+                    <p style="color: var(--gray); margin-bottom: 10px;"> +91 1800 123 4567</p>
+                    <p style="color: var(--gray); margin-bottom: 10px;"> info.leafpure@gmail.com<br>✉️ sales.leafpure@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Leafpure. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
+

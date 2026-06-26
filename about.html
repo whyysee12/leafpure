@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Leafpure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .page-header {
+            background: var(--secondary-dark);
+            padding: 150px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-item.left { left: 0; }
+        .timeline-item.right { left: 50%; }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--white);
+            border: 4px solid var(--primary);
+            top: 25px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item.right::after { left: -10px; }
+
+        .content {
+            padding: 20px 30px;
+            background-color: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .content h3 { color: var(--primary-dark); font-size: 1.5rem; margin-bottom: 10px; }
+        
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .mv-card {
+            background: var(--light);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border-top: 5px solid var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-main"><span class="logo-leaf">LEAF</span><span class="logo-pure">PURE</span></div>
+                <div class="logo-tagline">Inspired by Green Energy</div>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="manufacturing.html" class="nav-link">Manufacturing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header fade-in-up">
+        <div class="container">
+            <h1 style="font-size: 3rem; color: var(--primary);">About Leafpure</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Building a brighter, sustainable future for Indian agriculture and homes.</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="mission-vision fade-in-up">
+                <div class="mv-card">
+                    <h2 style="font-size: 2rem; margin-bottom: 15px; color: var(--secondary-dark);">Our Mission</h2>
+                    <p>To illuminate every home and farm in India with reliable, high-quality, and affordable lighting products that enhance productivity and safety.</p>
+                </div>
+                <div class="mv-card">
+                    <h2 style="font-size: 2rem; margin-bottom: 15px; color: var(--secondary-dark);">Our Vision</h2>
+                    <p>To be the most trusted and innovative manufacturer of portable and solar lighting solutions in the world, driving sustainable growth.</p>
+                </div>
+            </div>
+            
+            <div class="section-title fade-in-up" style="margin-top: 80px;">
+                <h2>Our Journey</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="timeline fade-in-up">
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h3>2005</h3>
+                        <p>Leafpure was founded with a small manufacturing unit in New Delhi, producing basic flashlights.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <h3>2012</h3>
+                        <p>Expanded into agricultural lighting, launching the first generation of Farmer Torches.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h3>2018</h3>
+                        <p>Opened our state-of-the-art automated manufacturing facility, doubling production capacity.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <h3>2024</h3>
+                        <p>Launched the premium solar lighting range and crossed 10 million products sold.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
